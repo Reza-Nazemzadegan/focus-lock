@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{57D677A7-FA9B-409A-B765-40733D51F57E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FocusLock.Core", "src\FocusLock.Core\FocusLock.Core.csproj", "{85DD499F-6630-4DAB-8C1B-F16B6544474B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FocusLock.Service", "src\FocusLock.Service\FocusLock.Service.csproj", "{22428292-78FF-402F-A2C6-B0E03C834D14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FocusLock.Watchdog", "src\FocusLock.Watchdog\FocusLock.Watchdog.csproj", "{F50E8A74-1DC3-45A0-BD2C-8B0BAA908803}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FocusLock.App", "src\FocusLock.App\FocusLock.App.csproj", "{5CD41117-7714-4287-A7C0-92309C72A983}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FocusLock.Setup", "src\FocusLock.Setup\FocusLock.Setup.csproj", "{7B7D65E5-5B5C-4F33-9D54-1770F0BC9A77}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{1BEA285E-0A6F-4399-97D3-D4D1447C5177}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FocusLock.Core.Tests", "tests\FocusLock.Core.Tests\FocusLock.Core.Tests.csproj", "{03E6CFC1-4F6A-434B-A232-7E68DF49C815}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{85DD499F-6630-4DAB-8C1B-F16B6544474B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85DD499F-6630-4DAB-8C1B-F16B6544474B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85DD499F-6630-4DAB-8C1B-F16B6544474B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85DD499F-6630-4DAB-8C1B-F16B6544474B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22428292-78FF-402F-A2C6-B0E03C834D14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22428292-78FF-402F-A2C6-B0E03C834D14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22428292-78FF-402F-A2C6-B0E03C834D14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22428292-78FF-402F-A2C6-B0E03C834D14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F50E8A74-1DC3-45A0-BD2C-8B0BAA908803}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F50E8A74-1DC3-45A0-BD2C-8B0BAA908803}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F50E8A74-1DC3-45A0-BD2C-8B0BAA908803}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F50E8A74-1DC3-45A0-BD2C-8B0BAA908803}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CD41117-7714-4287-A7C0-92309C72A983}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CD41117-7714-4287-A7C0-92309C72A983}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CD41117-7714-4287-A7C0-92309C72A983}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CD41117-7714-4287-A7C0-92309C72A983}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B7D65E5-5B5C-4F33-9D54-1770F0BC9A77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B7D65E5-5B5C-4F33-9D54-1770F0BC9A77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B7D65E5-5B5C-4F33-9D54-1770F0BC9A77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B7D65E5-5B5C-4F33-9D54-1770F0BC9A77}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03E6CFC1-4F6A-434B-A232-7E68DF49C815}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03E6CFC1-4F6A-434B-A232-7E68DF49C815}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03E6CFC1-4F6A-434B-A232-7E68DF49C815}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03E6CFC1-4F6A-434B-A232-7E68DF49C815}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{85DD499F-6630-4DAB-8C1B-F16B6544474B} = {57D677A7-FA9B-409A-B765-40733D51F57E}
+		{22428292-78FF-402F-A2C6-B0E03C834D14} = {57D677A7-FA9B-409A-B765-40733D51F57E}
+		{F50E8A74-1DC3-45A0-BD2C-8B0BAA908803} = {57D677A7-FA9B-409A-B765-40733D51F57E}
+		{5CD41117-7714-4287-A7C0-92309C72A983} = {57D677A7-FA9B-409A-B765-40733D51F57E}
+		{7B7D65E5-5B5C-4F33-9D54-1770F0BC9A77} = {57D677A7-FA9B-409A-B765-40733D51F57E}
+		{03E6CFC1-4F6A-434B-A232-7E68DF49C815} = {1BEA285E-0A6F-4399-97D3-D4D1447C5177}
+	EndGlobalSection
+EndGlobal

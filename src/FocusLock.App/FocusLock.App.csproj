@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\FocusLock.Core\FocusLock.Core.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- The double-clickable entry point is named FocusLock.exe -->
+    <AssemblyName>FocusLock</AssemblyName>
+    <Product>FocusLock</Product>
+    <AssemblyTitle>FocusLock</AssemblyTitle>
+    <ApplicationIcon>Assets\FocusLock.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\FocusLock.ico" />
+    <Resource Include="Assets\FocusLock.ico" />
+  </ItemGroup>
+
+</Project>
